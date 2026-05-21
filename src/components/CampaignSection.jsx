@@ -21,9 +21,12 @@ const CampaignSection = () => {
               className="relative rounded-2xl overflow-hidden aspect-[4/5] shadow-2xl border border-white/5"
             >
               <img 
-                src="/section3.png" 
+                src="/section3.webp" 
                 alt="Sisterhood Twins cloth 1" 
                 className="w-full h-full object-cover"
+                loading="lazy"
+                width="800"
+                height="1000"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-900/50 to-transparent"></div>
             </motion.div>
@@ -36,9 +39,12 @@ const CampaignSection = () => {
               className="relative rounded-2xl overflow-hidden aspect-[4/5] mt-12 shadow-2xl border border-white/5"
             >
               <img 
-                src="/section4.png" 
+                src="/section4.webp" 
                 alt="Sisterhood Twins cloth 2" 
                 className="w-full h-full object-cover"
+                loading="lazy"
+                width="800"
+                height="1000"
               />
               <div className="absolute inset-0 bg-gradient-to-t from-dark-900/50 to-transparent"></div>
             </motion.div>

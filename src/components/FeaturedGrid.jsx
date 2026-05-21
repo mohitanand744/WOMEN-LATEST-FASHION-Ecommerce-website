@@ -6,35 +6,35 @@ const CATEGORIES = [
     id: 1,
     title: 'Evening Wear',
     subtitle: 'Timeless Elegance',
-    image: '/bannerImage1.png',
+    image: '/bannerImage1.webp',
     size: 'large'
   },
   {
     id: 2,
     title: 'Signature Bags',
     subtitle: 'Pure Luxury',
-    image: '/section1.png',
+    image: '/section1.webp',
     size: 'small'
   },
   {
     id: 3,
     title: 'Accessories',
     subtitle: 'Finishing Touches',
-    image: '/heroBG1.png',
+    image: '/heroBG1.webp',
     size: 'small'
   },
   {
     id: 4,
     title: 'Haute Couture',
     subtitle: 'Parisian Style',
-    image: '/section2.png',
+    image: '/section2.webp',
     size: 'small'
   },
   {
     id: 5,
     title: 'Summer Edit',
     subtitle: 'Resort Wear',
-    image: '/product0.png',
+    image: '/product0.webp',
     size: 'small'
   }
 ];
@@ -93,6 +93,7 @@ const FeaturedGrid = () => {
                 src={cat.image} 
                 alt={cat.title} 
                 className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-105"
+                loading="lazy"
               />
               <div className="absolute inset-0 p-8 flex flex-col justify-end z-20">
                 <span className="text-gold-400 text-sm uppercase tracking-widest mb-2 font-body">{cat.subtitle}</span>

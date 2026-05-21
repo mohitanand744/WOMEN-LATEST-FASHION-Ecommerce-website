@@ -87,7 +87,7 @@ const Footer = ({ onOpenSizeGuide }) => {
               <li><button onClick={() => handleScrollClick('campaign')} className="hover:text-gold-500 transition-colors">Sisterhood</button></li>
               <li><button onClick={() => handleScrollClick('featured')} className="hover:text-gold-500 transition-colors">Featured</button></li>
               <li><button onClick={() => handleScrollClick('collection')} className="hover:text-gold-500 transition-colors">Collection</button></li>
-              <li><button onClick={() => handleScrollClick('story')} className="hover:text-gold-500 transition-colors">Our Story</button></li>
+              <li><Link to="/about" className="hover:text-gold-500 transition-colors">About Us</Link></li>
               <li><button onClick={() => handleScrollClick('trending')} className="hover:text-gold-500 transition-colors">Trending</button></li>
             </ul>
           </div>
@@ -123,6 +123,8 @@ const Footer = ({ onOpenSizeGuide }) => {
               <li><Link to="/terms" className="hover:text-gold-500 transition-colors">Terms & Conditions</Link></li>
               <li><Link to="/privacy" className="hover:text-gold-500 transition-colors">Privacy Policy</Link></li>
               <li><Link to="/cookie" className="hover:text-gold-500 transition-colors">Cookie Policy</Link></li>
+              <li><Link to="/shipping" className="hover:text-gold-500 transition-colors">Shipping Policy</Link></li>
+              <li><Link to="/returns" className="hover:text-gold-500 transition-colors">Return & Refund Policy</Link></li>
             </ul>
           </div>
 

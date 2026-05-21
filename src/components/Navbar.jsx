@@ -133,7 +133,7 @@ const Navbar = ({ cartItemCount, onOpenCart, wishlistCount, onOpenWishlist, setP
               >
                 <Heart size={24} strokeWidth={1.25} aria-hidden="true" />
                 {wishlistCount > 0 && (
-                  <span className="absolute -top-2 -right-2 bg-gold-500 text-dark-900 text-[11px] font-bold font-sans min-w-[20px] h-[20px] px-1 flex items-center justify-center rounded-full leading-none shadow-xl border border-dark-900/10">
+                  <span className="absolute -top-2 -right-2 bg-gold-500 text-dark-900 text-[13px] font-bold font-sans min-w-[20px] h-[20px] px-1 flex items-center justify-center rounded-full leading-none shadow-xl border border-dark-900/10">
                     {wishlistCount}
                   </span>
                 )}
@@ -148,7 +148,7 @@ const Navbar = ({ cartItemCount, onOpenCart, wishlistCount, onOpenWishlist, setP
               >
                 <CustomBagIcon className="w-[26px] h-[26px]" aria-hidden="true" />
                 {cartItemCount > 0 && (
-                  <span className="absolute -top-2 -right-2 bg-gold-500 text-dark-900 text-[11px] font-bold font-sans min-w-[20px] h-[20px] px-1 flex items-center justify-center rounded-full leading-none shadow-xl border border-dark-900/10">
+                  <span className="absolute -top-2 -right-2 bg-gold-500 text-dark-900 text-[13px] font-bold font-sans min-w-[20px] h-[20px] px-1 flex items-center justify-center rounded-full leading-none shadow-xl border border-dark-900/10">
                     {cartItemCount}
                   </span>
                 )}
@@ -171,8 +171,8 @@ const Navbar = ({ cartItemCount, onOpenCart, wishlistCount, onOpenWishlist, setP
           >
             {/* Floating Gold Glassmorphic Bubbles */}
             <div className="absolute inset-0 overflow-hidden pointer-events-none opacity-40">
-              <motion.div 
-                animate={{ 
+              <motion.div
+                animate={{
                   y: [0, -60, 0],
                   x: [0, 30, 0],
                   scale: [1, 1.1, 1],
@@ -181,8 +181,8 @@ const Navbar = ({ cartItemCount, onOpenCart, wishlistCount, onOpenWishlist, setP
                 transition={{ duration: 12, repeat: Infinity, ease: "easeInOut" }}
                 className="absolute top-1/4 -left-20 w-60 h-60 rounded-full bg-gradient-to-br from-gold-500/30 to-transparent backdrop-blur-md border border-gold-500/40"
               />
-              <motion.div 
-                animate={{ 
+              <motion.div
+                animate={{
                   y: [0, -100, 0],
                   x: [0, -40, 0],
                   scale: [1, 0.9, 1],
@@ -191,8 +191,8 @@ const Navbar = ({ cartItemCount, onOpenCart, wishlistCount, onOpenWishlist, setP
                 transition={{ duration: 18, repeat: Infinity, ease: "easeInOut", delay: 2 }}
                 className="absolute top-1/2 -right-20 w-48 h-48 rounded-full bg-gradient-to-br from-gold-500/20 to-transparent backdrop-blur-md border border-gold-500/30"
               />
-              <motion.div 
-                animate={{ 
+              <motion.div
+                animate={{
                   y: [0, -40, 0],
                   x: [0, 20, 0],
                   scale: [1, 1.2, 1]

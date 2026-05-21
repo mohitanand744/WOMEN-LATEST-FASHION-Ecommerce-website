@@ -27,6 +27,9 @@ const ProductCard = ({ product, onAddToCart, onAddToWishlist, isWishlisted }) =>
           alt={product.name}
           className="w-full h-full object-cover"
           draggable="false"
+          loading="lazy"
+          width="400"
+          height="600"
         />
 
         {/* Badges */}

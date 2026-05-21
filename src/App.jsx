@@ -1,4 +1,4 @@
-import { useState, useEffect } from 'react';
+import { useState, useEffect, lazy, Suspense } from 'react';
 import { Routes, Route, useLocation } from 'react-router-dom';
 import { motion, AnimatePresence } from 'framer-motion';
 import Navbar from './components/Navbar';
@@ -16,11 +16,14 @@ import CampaignSection from './components/CampaignSection';
 import FAQs from './components/FAQs';
 import Footer from './components/Footer';
 
-// Import New Pages
-import TermsPage from './components/TermsPage';
-import PrivacyPage from './components/PrivacyPage';
-import ContactPage from './components/ContactPage';
-import CookiePage from './components/CookiePage';
+// Import New Pages with lazy loading
+const TermsPage = lazy(() => import('./components/TermsPage'));
+const PrivacyPage = lazy(() => import('./components/PrivacyPage'));
+const ContactPage = lazy(() => import('./components/ContactPage'));
+const CookiePage = lazy(() => import('./components/CookiePage'));
+const ShippingPage = lazy(() => import('./components/ShippingPage'));
+const ReturnPage = lazy(() => import('./components/ReturnPage'));
+const AboutPage = lazy(() => import('./components/AboutPage'));
 import SizeGuideModal from './components/SizeGuideModal';
 import FilterBar from './components/FilterBar';
 import Loader from './components/Loader';
@@ -257,10 +260,13 @@ function App() {
                 </>
               } />
 
-              <Route path="/terms" element={<TermsPage />} />
-              <Route path="/privacy" element={<PrivacyPage />} />
-              <Route path="/contact" element={<ContactPage />} />
-              <Route path="/cookie" element={<CookiePage />} />
+              <Route path="/terms" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><TermsPage /></Suspense>} />
+              <Route path="/privacy" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><PrivacyPage /></Suspense>} />
+              <Route path="/contact" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><ContactPage /></Suspense>} />
+              <Route path="/cookie" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><CookiePage /></Suspense>} />
+              <Route path="/shipping" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><ShippingPage /></Suspense>} />
+              <Route path="/returns" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><ReturnPage /></Suspense>} />
+              <Route path="/about" element={<Suspense fallback={<div className="h-screen flex items-center justify-center text-gold-500">Loading...</div>}><AboutPage /></Suspense>} />
             </Routes>
           </main>
 

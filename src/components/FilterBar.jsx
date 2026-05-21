@@ -12,13 +12,13 @@ const SORT_OPTIONS = [
   { label: 'Price: High to Low', value: 'price-high' },
 ];
 
-const FilterBar = ({ 
-  activeCategory, 
-  onCategoryChange, 
-  activeSort, 
+const FilterBar = ({
+  activeCategory,
+  onCategoryChange,
+  activeSort,
   onSortChange,
   activePrice,
-  onPriceChange 
+  onPriceChange
 }) => {
   const [isSortOpen, setIsSortOpen] = useState(false);
   const [isFilterOpen, setIsFilterOpen] = useState(false);
@@ -36,11 +36,10 @@ const FilterBar = ({
               <button
                 key={cat}
                 onClick={() => onCategoryChange(cat.toLowerCase())}
-                className={`px-8 py-3 rounded-2xl text-[11px] font-black uppercase tracking-[0.2em] transition-all duration-500 border whitespace-nowrap ${
-                  activeCategory.toLowerCase() === cat.toLowerCase()
+                className={`px-8 py-3 rounded-2xl text-[13px] font-black uppercase tracking-[0.2em] transition-all duration-500 border whitespace-nowrap ${activeCategory.toLowerCase() === cat.toLowerCase()
                     ? 'bg-gold-500 border-gold-500 text-dark-900 shadow-[0_10px_25px_rgba(212,175,55,0.3)] scale-105'
                     : 'bg-dark-800 border-white/5 text-gray-500 hover:border-gold-500/40 hover:text-gold-400'
-                }`}
+                  }`}
               >
                 {cat}
               </button>
@@ -73,16 +72,15 @@ const FilterBar = ({
           {/* Main Filter Button */}
           <button
             onClick={() => setIsFilterOpen(!isFilterOpen)}
-            className={`flex items-center gap-3 px-6 py-3 rounded-2xl border transition-all duration-500 group flex-1 lg:flex-none justify-center ${
-              isFilterOpen 
-                ? 'bg-gold-500 border-gold-500 text-dark-900' 
+            className={`flex items-center gap-3 px-6 py-3 rounded-2xl border transition-all duration-500 group flex-1 lg:flex-none justify-center ${isFilterOpen
+                ? 'bg-gold-500 border-gold-500 text-dark-900'
                 : 'bg-dark-800 border-white/5 text-white hover:border-gold-500/30'
-            }`}
+              }`}
             aria-label={isFilterOpen ? "Close filters" : "Open filters"}
             aria-expanded={isFilterOpen}
           >
             <SlidersHorizontal size={18} className={isFilterOpen ? 'text-dark-900' : 'text-gold-400 group-hover:rotate-180 transition-transform duration-700'} aria-hidden="true" />
-            <span className="text-[11px] font-black uppercase tracking-[0.2em]">Filters</span>
+            <span className="text-[13px] font-black uppercase tracking-[0.2em]">Filters</span>
           </button>
 
           {/* Sort Dropdown */}
@@ -94,7 +92,7 @@ const FilterBar = ({
               aria-haspopup="listbox"
               aria-expanded={isSortOpen}
             >
-              <span className="text-[11px] font-black uppercase tracking-[0.2em] truncate">
+              <span className="text-[13px] font-black uppercase tracking-[0.2em] truncate">
                 {SORT_OPTIONS.find(opt => opt.value === activeSort)?.label}
               </span>
               <ChevronDown size={18} className={`text-gold-400 transition-transform duration-500 ${isSortOpen ? 'rotate-180' : ''}`} aria-hidden="true" />
@@ -118,7 +116,7 @@ const FilterBar = ({
                           onSortChange(opt.value);
                           setIsSortOpen(false);
                         }}
-                        className="flex items-center justify-between w-full px-5 py-4 text-left text-[11px] font-black uppercase tracking-[0.2em] rounded-2xl hover:bg-gold-500/5 transition-all duration-300 group"
+                        className="flex items-center justify-between w-full px-5 py-4 text-left text-[13px] font-black uppercase tracking-[0.2em] rounded-2xl hover:bg-gold-500/5 transition-all duration-300 group"
                       >
                         <span className={activeSort === opt.value ? 'text-gold-400' : 'text-gray-400 group-hover:text-white'}>
                           {opt.label}
@@ -155,7 +153,7 @@ const FilterBar = ({
                 </div>
                 <div className="px-1">
                   <label htmlFor="price-range" className="sr-only">Price Range</label>
-                  <input 
+                  <input
                     id="price-range"
                     type="range"
                     min="0"
@@ -202,12 +200,12 @@ const FilterBar = ({
                     { color: '#006400', name: 'Emerald' },
                     { color: '#F5F5DC', name: 'Ivory' }
                   ].map(item => (
-                    <button 
-                      key={item.color} 
+                    <button
+                      key={item.color}
                       className="group flex flex-col items-center gap-2"
                       aria-label={`Filter by color: ${item.name}`}
                     >
-                      <div 
+                      <div
                         className="w-12 h-12 rounded-2xl border border-white/10 cursor-pointer transition-all duration-500 ring-offset-8 ring-offset-dark-900 group-hover:ring-2 group-hover:ring-gold-500 group-hover:scale-110 shadow-2xl"
                         style={{ backgroundColor: item.color }}
                       />
@@ -224,7 +222,7 @@ const FilterBar = ({
       {/* Active Filter Chips - Minimal & Premium */}
       <AnimatePresence>
         {hasFilters && (
-          <motion.div 
+          <motion.div
             initial={{ opacity: 0, y: 10 }}
             animate={{ opacity: 1, y: 0 }}
             exit={{ opacity: 0, y: 10 }}
@@ -232,7 +230,7 @@ const FilterBar = ({
           >
             {activeCategory !== 'all' && (
               <span className="flex items-center gap-3 px-5 py-2 bg-gold-500/5 border border-gold-500/10 text-gold-500 text-[9px] font-black uppercase tracking-[0.3em] rounded-2xl group hover:border-gold-500/30 transition-all">
-                {CATEGORIES.map(c => c.toLowerCase()).includes(activeCategory.toLowerCase()) 
+                {CATEGORIES.map(c => c.toLowerCase()).includes(activeCategory.toLowerCase())
                   ? `Category: ${activeCategory}`
                   : `Search: "${activeCategory}"`
                 }

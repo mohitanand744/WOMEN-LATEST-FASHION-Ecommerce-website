@@ -7,7 +7,7 @@ const TRENDING_PRODUCTS = [
     id: 105,
     name: "Sahara Sun Maxi Dress",
     price: 395.00,
-    image: "/product9.png",
+    image: "/product9.webp",
     category: "Dresses"
   },
   {
@@ -15,28 +15,28 @@ const TRENDING_PRODUCTS = [
     name: 'Velvet Evening Blazer',
     category: 'Outerwear',
     price: 899.00,
-    image: '/product4.png'
+    image: '/product4.webp'
   },
   {
     id: 102,
     name: 'Silk Satin Gown',
     category: 'Evening Wear',
     price: 1299.00,
-    image: '/product5.png'
+    image: '/product5.webp'
   },
   {
     id: 103,
     name: 'Diamond Encrusted Clutch',
     category: 'Accessories',
     price: 2499.00,
-    image: '/product6.png'
+    image: '/product6.webp'
   },
   {
     id: 104,
     name: 'Gold Trimmed Stilettos',
     category: 'Shoes',
     price: 799.00,
-    image: '/product1.png'
+    image: '/product1.webp'
   }
 ];
 

@@ -2,13 +2,13 @@ import { useState, useRef, useEffect } from 'react';
 import { motion } from 'framer-motion';
 
 const CATEGORIES = [
-  { id: 1, name: 'Haute Couture', image: '/product0.png' },
-  { id: 2, name: 'Kimono Wraps', image: '/product1.png' },
-  { id: 3, name: 'Grecian Drapes', image: '/product2.png' },
-  { id: 4, name: 'Riviera Maxis', image: '/product3.png' },
-  { id: 5, name: 'Italian Lace', image: '/product4.png' },
-  { id: 6, name: 'Spanish Midis', image: '/product5.png' },
-  { id: 7, name: 'Sahara Sun', image: '/product9.png' },
+  { id: 1, name: 'Haute Couture', image: '/product0.webp' },
+  { id: 2, name: 'Kimono Wraps', image: '/product1.webp' },
+  { id: 3, name: 'Grecian Drapes', image: '/product2.webp' },
+  { id: 4, name: 'Riviera Maxis', image: '/product3.webp' },
+  { id: 5, name: 'Italian Lace', image: '/product4.webp' },
+  { id: 6, name: 'Spanish Midis', image: '/product5.webp' },
+  { id: 7, name: 'Sahara Sun', image: '/product9.webp' },
 ];
 
 const CategorySlider = () => {
@@ -90,6 +90,9 @@ const CategorySlider = () => {
                     alt={cat.name} 
                     className="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
                     draggable="false"
+                    loading="lazy"
+                    width="280"
+                    height="373"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-dark-900 via-transparent to-transparent opacity-60 group-hover:opacity-80 transition-opacity"></div>
                   <div className="absolute inset-0 flex items-end justify-center p-6">

@@ -1,5 +1,5 @@
 import { motion, AnimatePresence } from 'framer-motion';
-import { X, Minus, Plus, ShoppingBag } from 'lucide-react';
+import { X, Minus, Plus, ShoppingBag, Info } from 'lucide-react';
 
 const CartSidebar = ({ isOpen, onClose, items, onUpdateQuantity, onRemove, total }) => {
   return (
@@ -104,13 +104,12 @@ const CartSidebar = ({ isOpen, onClose, items, onUpdateQuantity, onRemove, total
                   <span className="text-gray-400 uppercase tracking-widest text-sm font-body">Subtotal</span>
                   <span className="text-2xl font-serif text-gold-400">${total.toFixed(2)}</span>
                 </div>
-                <motion.button 
-                  whileHover={{ scale: 1.02 }}
-                  whileTap={{ scale: 0.98 }}
-                  className="w-full bg-gradient-to-r from-gold-500 to-yellow-300 hover:from-gold-400 hover:to-yellow-200 text-black py-4 font-serif text-xl tracking-wider font-bold transition-all rounded-[2rem] shadow-[0_0_20px_rgba(212,175,55,0.3)] hover:shadow-[0_0_30px_rgba(212,175,55,0.5)]"
+                <div 
+                  className="w-full bg-white/5 border border-white/10 text-gray-300 py-4 px-6 flex items-center justify-center gap-3 font-serif text-lg tracking-wider rounded-[2rem]"
                 >
-                  Proceed to Checkout
-                </motion.button>
+                  <Info size={20} className="text-gold-400" />
+                  Contact to Order
+                </div>
               </div>
             )}
           </motion.div>

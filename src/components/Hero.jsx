@@ -2,9 +2,9 @@ import { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'framer-motion';
 
 const HERO_IMAGES = [
-  "/heroBG1.png",
-  "/heroBG2.png",
-  "/heroBG3.png"
+  "/heroBG1.webp",
+  "/heroBG2.webp",
+  "/heroBG3.webp"
 ];
 
 const Hero = () => {
@@ -31,6 +31,8 @@ const Hero = () => {
             exit={{ opacity: 0 }}
             transition={{ duration: 1.5, ease: "easeInOut" }}
             className="w-full h-full object-cover absolute inset-0"
+            loading="eager"
+            fetchpriority="high"
           />
         </AnimatePresence>
         {/* Dark overlay gradient */}
@@ -60,7 +62,7 @@ const Hero = () => {
             className="flex items-center gap-3 mb-6 md:mb-5"
           >
             <div className="h-[1.5px] w-12 bg-gold-500" />
-            <span className="text-gold-400 text-[11px] md:text-[14px] font-black uppercase tracking-[0.4em] md:tracking-[0.5em]">
+            <span className="text-gold-400 text-[13px] md:text-[14px] font-black uppercase tracking-[0.4em] md:tracking-[0.5em]">
               Autumn / Winter {new Date().getFullYear()}
             </span>
           </motion.div>

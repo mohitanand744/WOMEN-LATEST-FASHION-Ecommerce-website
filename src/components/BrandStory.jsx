@@ -46,9 +46,12 @@ const BrandStory = () => {
           className="relative h-[500px] rounded-2xl overflow-hidden"
         >
           <img 
-            src="/section1.png" 
+            src="/section1.webp" 
             alt="Velvet Lumina Heritage" 
             className="w-full h-full object-cover"
+            loading="lazy"
+            width="800"
+            height="1000"
           />
           <div className="absolute inset-0 bg-gradient-to-r from-dark-900/50 to-transparent"></div>
         </motion.div>
